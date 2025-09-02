@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Sachin 👋  
 
-<!--
-**sgurarikar/sgurarikar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 **Senior Engineer | AI/ML Enthusiast | Data Science Practitioner**
 
-Here are some ideas to get you started:
+I bring **~19 years of IT experience** in enterprise systems & product engineering and focus on building practical AI/ML utilities and prototypes.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🔹 About
+- 🎓 Masters & PG Diploma in Data Science (IIIT-B / UpGrad)  
+- 🛠️ Current focus: RAG systems, hybrid retrievers, Streamlit demos, and AI utilities (speech-to-text, summarizer, cost estimator)  
+- 🌱 I share learning projects and reusable tools for applied AI
+
+---
+
+## 🔹 Repos to check
+- `scrag-pipeline` — RAG pipeline (prototype / WIP)  
+- `ai-utilities` — small reusable tools (speech2text, summarizer, cost estimator)  WIP
+- `portfolio` — polished demos & notebooks WIP
+
+---
+
+## 🔹 Connect
+- LinkedIn: www.linkedin.com/in/sachingurarikar
+- Email: sgurarikar@gmail.com
